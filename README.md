@@ -2,7 +2,20 @@
 
 **Unsloth Skill** — Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization. Upgraded from a skill originally authored by @Orchestra-Research on GitHub.
 
-TODO: author a synopsis by hand before packaging -- never auto-extracted from source content. Recommended structure: what it does, when to reach for it, and why to trust this package (see the .aiskill spec's synopsis field). When converting a batch or cherry-picked list, every skill gets this same placeholder -- write each one's real synopsis afterward, same as capabilities/permissions.
+Covers Unsloth, a fine-tuning library optimized for speed and reduced memory use on
+consumer GPUs, auto-generated from its official documentation. Note this particular
+conversion is thinner than most in this registry -- the source skill itself was still in
+an early, mostly-scaffolded state at conversion time (its own notes describe quick-
+reference patterns as "to be added as you use the skill"), so treat the bundled reference
+material as a starting point to consult and expand, not a complete guide.
+
+Reach for this as a first-pass reference when fine-tuning with Unsloth specifically, with
+the expectation that some details may need verifying against Unsloth's own current docs
+rather than assuming full coverage here.
+
+Converted from Orchestra-Research's AI-Research-SKILLs collection under an MIT license,
+verified against the Cup and Ring Registry -- its content is unmodified from the original
+author's instructions beyond the mechanical .aiskill packaging conversion.
 
 | | |
 |---|---|
@@ -24,9 +37,8 @@ Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80%
 
 Before using this skill, ensure the following are available in the AI agent's environment:
 
-- Python 3.8 or later
-- [Add any pip packages, e.g. `pip install pyyaml weasyprint`]
-- [Add any system tools, e.g. `git`, `gh` CLI]
+- Python with `pip install unsloth`
+- An NVIDIA GPU
 
 ---
 
